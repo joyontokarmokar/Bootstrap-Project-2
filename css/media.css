@@ -1,0 +1,590 @@
+/*Extra Small Device CSS Start*/
+@media (max-width: 428px) {
+
+/*Navbar CSS Start*/
+.navbar {
+    padding: 15px 0px;
+}
+.navbar-brand img {
+    width: 80%;
+}
+.navbar-nav {
+    background-color: #5956E8;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.navbar-nav .nav-link {
+    color: #ffff;
+    padding: 10px 0px!important;
+    border-bottom: 1px solid #c5c5c57a;
+}
+.navbar-nav .nav-item:last-child .nav-link {
+    border-bottom: none;
+}
+.navbar-nav .nav-link:hover {
+    color: #0e0bde;
+}
+.nav-btn a {
+    background-color: #ffffff;
+    padding: 13px 24px;
+    color: #5956E8;
+}
+.nav-btn {
+    padding: 25px 0px;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler i {
+    color: #5956E8;
+    font-size: 25px;
+}
+/*Navbar CSS End*/
+
+/*Banner CSS Start*/
+
+#banner {
+    padding: 80px 0px;
+}
+.banner-left h2 {
+    font-size: 30px;
+    line-height: 42px;
+}
+.banner-left p {
+   max-width: 100%;
+}
+.banner-right {
+    padding-top: 50px;
+}
+/*Banner CSS End*/
+/*Service CSS Start*/
+
+#service {
+    padding: 50px 0px;
+}
+.heading h2 {
+    font-size: 30px;
+}
+.heading p {
+    padding: 0px 0px;
+}
+.service-item {
+    padding: 30px 30px;
+}
+.service-item p {
+    padding-right: 0px;
+}
+/*Service CSS End*/
+
+/*Portfolio CSS Start*/
+#Portfolio {
+    padding-bottom: 50px;
+}
+.port-overlay {
+    padding: 30px 25px;
+}
+.port-overlay h3 {
+    padding-bottom: 0px;
+}
+/*Portfolio CSS End*/
+
+/*Team CSS Start*/
+#team {
+    padding-bottom: 50px;
+}
+.team-item {
+    margin: 15px 0;
+}
+#feedback .heading p {
+    padding-right: 0px;
+}
+.feedback-item {
+    margin-bottom: 20px;
+}
+#feedback {
+    padding-bottom: 50px;
+}
+.blog-info p {
+    padding-right: 20px;
+}
+/*Team CSS End*/
+
+/*Footer CSS Start*/
+footer {
+    padding: 50px 0px;
+}
+.first-item p {
+    max-width: 90%;
+    margin: 0 auto;
+}
+.first-item {
+    text-align: center;
+}
+.footer-item {
+    padding-bottom: 30px;
+}
+footer {
+    padding-bottom: 0px;
+}
+/*Footer CSS End*/
+}
+
+@media (min-width: 429px) and (max-width: 575.98px) {
+
+/*Navbar CSS Start*/
+.navbar {
+    padding: 15px 0px;
+}
+.navbar-brand img {
+    width: 80%;
+}
+.navbar-collapse {
+    margin-top: 20px;
+}
+.navbar-nav {
+    background-color: #5956E8;
+    text-align: center;
+    border-radius: 10px;
+}
+.navbar-nav .nav-link {
+    color: #ffff;
+    padding: 10px 0px!important;
+    border-bottom: 1px solid #c5c5c57a;
+}
+.navbar-nav .nav-item:last-child .nav-link {
+    border-bottom: none;
+}
+.navbar-nav .nav-link:hover {
+    color: #0e0bde;
+}
+.nav-btn a {
+    background-color: #ffffff;
+    padding: 13px 24px;
+    color: #5956E8;
+}
+.nav-btn {
+    padding: 25px 0px;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler i {
+    color: #5956E8;
+    font-size: 25px;
+}
+/*Navbar CSS End*/
+
+/*Banner CSS Start*/
+
+#banner {
+    padding: 80px 0px;
+}
+.banner-left h2 {
+    font-size: 38px;
+    line-height: 50px;
+}
+.banner-left p {
+   max-width: 100%;
+}
+.banner-right {
+    padding-top: 50px;
+}
+/*Banner CSS End*/
+/*Service CSS Start*/
+
+#service {
+    padding: 50px 0px;
+}
+.heading h2 {
+    font-size: 30px;
+}
+.heading p {
+    padding: 0px 12px;
+}
+.service-item {
+    padding: 30px 30px;
+}
+.service-item p {
+    padding-right: 65px;
+}
+/*Service CSS End*/
+
+/*Portfolio CSS Start*/
+#Portfolio {
+    padding-bottom: 50px;
+}
+.port-overlay {
+    padding: 30px 25px;
+}
+.port-overlay h3 {
+    padding-bottom: 0px;
+}
+/*Portfolio CSS End*/
+
+/*Team CSS Start*/
+#team {
+    padding-bottom: 50px;
+}
+.team-item {
+    margin: 15px 0;
+}
+#feedback .heading p {
+    padding-right: 22px;
+}
+.feedback-item {
+    margin-bottom: 20px;
+}
+.feedback-item p {
+    padding-right: 20px;
+}
+#feedback {
+    padding-bottom: 50px;
+}
+.blog-info p {
+    padding-right: 50px;
+}
+/*Team CSS End*/
+
+/*Footer CSS Start*/
+footer {
+    padding: 50px 0px;
+}
+.first-item p {
+    max-width: 90%;
+    margin: 0 auto;
+}
+.first-item {
+    text-align: center;
+}
+.footer-item {
+    padding-bottom: 30px;
+}
+footer {
+    padding-bottom: 0px;
+}
+}
+/*Extra Device CSS End*/
+
+/*Small Device CSS Start*/
+@media (min-width: 576px) and (max-width: 767.98px) {
+/*Navbar CSS Start*/
+.navbar {
+    padding: 15px 0px;
+}
+.navbar-brand img {
+    width: 80%;
+}
+.navbar-collapse {
+    margin-top: 20px;
+}
+.navbar-nav {
+    background-color: #5956E8;
+    text-align: center;
+    border-radius: 10px;
+}
+.navbar-nav .nav-link {
+    color: #ffff;
+    padding: 10px 0px!important;
+    border-bottom: 1px solid #c5c5c57a;
+}
+.navbar-nav .nav-item:last-child .nav-link {
+    border-bottom: none;
+}
+.navbar-nav .nav-link:hover {
+    color: #0e0bde;
+}
+.nav-btn a {
+    background-color: #ffffff;
+    padding: 13px 24px;
+    color: #5956E8;
+}
+.nav-btn {
+    padding: 25px 0px;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler i {
+    color: #5956E8;
+    font-size: 25px;
+}
+/*Navbar CSS End*/
+
+/*Banner CSS Start*/
+
+#banner {
+    padding: 80px 0px;
+}
+.banner-left h2 {
+    font-size: 46px;
+    line-height: 60px;
+}
+.banner-right {
+    margin-top: 50px;
+}
+/*Banner CSS End*/
+
+/*Services CSS Start*/
+.heading p {
+    padding: 0 1px;
+}
+.service-item {
+    padding: 15px 15px;
+}
+.service-item p {
+    padding-right: 0px;
+}
+/*Services CSS End*/
+
+/*Portfolio CSS Start*/
+.port-overlay h3 {
+    font-size: 19px;
+    padding-bottom: 0px;
+}
+.port-overlay a {
+    font-size: 15px;
+}
+.port-overlay {
+    padding: 20px 25px;
+}
+/*Portfolio CSS End*/
+
+/*Team CSS Start*/
+.team-item {
+    margin-bottom: 20px;
+}
+#team {
+    padding-bottom: 50px;
+}
+/*Team CSS End*/
+
+/*Feedback CSS Start*/
+#feedback .heading p {
+    padding-right: 28px;
+}
+/*Feedback CSS End*/
+
+/*News CSS Start*/
+.blog-info p {
+    padding-right: 25px;
+}
+.blog-item {
+    margin-bottom: 20px;
+}
+/*News CSS End*/
+
+/*Footer CSS Start*/
+.footer-item p {
+    max-width: 85%;
+}
+.footer-item {
+    padding-bottom: 40px;
+}
+footer {
+    padding: 50px;
+    padding-bottom: 0px;
+}
+/*Footer CSS End*/
+
+}
+/*Small Device CSS End*/
+
+/*Medium Device CSS Start*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+/*Navbar CSS Start*/
+.navbar-nav .nav-link {
+
+    padding: 0 15px!important;
+}
+.nav-btn a {
+    padding: 11px 20px;
+    font-size: 17px;
+}
+.navbar {
+    padding: 20px 0px;
+}
+/*Navbar CSS End*/
+
+/*Banner CSS Start*/
+#banner {
+    padding: 100px 0px;
+}
+.banner-left h2 {
+    font-size: 30px;
+    line-height: 48px;
+}
+.banner-left p {
+    max-width: 100%;
+}
+/*Banner CSS End*/
+
+/*Service CSS Start*/
+
+#service {
+    padding: 70px 0px;
+}
+.service-item {
+    padding: 20px 25px;
+}
+/*Service CSS End*/
+
+/*Portfolio CSS Start*/
+.heading p {
+    padding: 0 80px;
+}
+.port-overlay h3 {
+    padding-bottom: 0px;
+}
+.port-overlay {
+    padding: 35px 25px;
+}
+#Portfolio {
+    padding-bottom: 70px;
+}
+/*Portfolio CSS End*/
+
+/*Team CSS Start*/
+.content h3 {
+    font-size: 16px;
+}
+.content p {
+    font-size: 14px;
+}
+.content h3 {
+    line-height: 15px;
+}
+/*Team CSS End*/
+
+/*Feedback CSS Start*/
+#team {
+    padding-bottom: 80px;
+}
+#feedback .heading p {
+    padding-right: 153px;
+}
+.feedback-item {
+    padding: 20px 15px 24px 20px;
+}
+.feedback-item p {
+    padding-right: 0px;
+}
+.info h4 {
+    font-size: 17px;
+    line-height: 20px;
+}
+#feedback {
+    padding-bottom: 70px;
+}
+/*Feedback CSS End*/
+
+/*Blog CSS Start*/
+.blog-item {
+    padding: 15px 15px;
+}
+.blog-info h3 {
+    font-size: 18px;
+}
+.blog-info p {
+    padding-right: 0px;
+}
+.blog-info h3 {
+    padding-bottom: 5px;
+}
+/*Blog CSS End*/
+
+/*footer CSS Start*/
+footer {
+    padding: 70px 0px;
+    padding-bottom: 30px;
+}
+.footer-item {
+    padding-bottom: 30px;
+}
+.footer-item p {
+    margin: 0px auto;
+}
+.footer-item h3 {
+    font-size: 24px;
+}
+.first-item {
+    text-align: center;
+}
+/*footer CSS End*/
+}
+/*Medium Device CSS End*/
+
+/*Large Device CSS Start*/
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+/*Banner CSS Start*/
+.banner-left h2 {
+    font-size: 60px;
+}
+.banner-left p {
+    max-width: 100%;
+}
+/*Banner CSS End*/
+
+/*Services CSS Start*/
+.heading p {
+    padding: 0px 0px;
+}
+.service-item {
+    padding: 25px 25px;
+}
+.service-item p {
+    padding-right: 0px;
+}
+/*Services CSS End*/
+
+/*Portfolio CSS Start*/
+.port-overlay h3 {
+    font-size: 16px;
+    line-height: 22px;
+    padding-bottom: 0px;
+}
+.port-overlay {
+    padding: 20px 25px;
+}
+/*Portfolio CSS End*/
+
+/*Feedback CSS Start*/
+#feedback .heading p {
+    padding-right: 90px;
+}
+.feedback-item {
+    padding: 25px 20px 20px 25px;
+}
+.feedback-item p {
+    padding-right: 0px;
+}
+/*Feedback CSS End*/
+
+/*Blog CSS Start*/
+.blog-info p {
+    padding-right: 0px;
+}
+/*Blog CSS End*/
+
+/*Footer CSS Start*/
+.footer-item p {
+    max-width: 80%;
+}
+footer {
+    padding: 80px 0px;
+    padding-bottom: 30px;
+}
+/*Footer CSS End*/
+
+}

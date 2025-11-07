@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+  </head>
+  <body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<!--=== Navbar Start===-->
+<nav class="navbar navbar-expand-md">
+  <div class="container">
+    <a class="navbar-brand py-0" href="#"><img src="images/Logo.png" alt="logo"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Service</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Blog</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+        <li class="nav-item d-md-none">
+          <div class="nav-btn">
+            <a href="">Contact Us</a>
+      </div>
+        </li>
+      </ul>
+      <div class="nav-btn d-none d-lg-block">
+        <a data-bs-toggle="modal" data-bs-target="#staticBackdrop">Contact Us</a>
+        <!-- Modal -->
+                    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="staticBackdropLabel">Contact us</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form action="">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="mb-3">
+                                            <input type="text" placeholder="Enter Name" class="form-control">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="mb-3">
+                                            <input type="text" placeholder="Enter Email" class="form-control">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-12">
+                                        <div class="mb-3">
+                                           <textarea class="form-control" placeholder="Message" rows="5"></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 m-auto">
+                                        <div class="mb-3">
+                                           <button class="btn btn-success form-control">Submit</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+        <!-- Modal End -->
+      </div>
+    </div>
+  </div>
+</nav>
+<!--=== Navbar End===-->
+
+<!--=== Banner Start===-->
+<section id="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 col-md-6">
+        <div class="banner-left">
+          <h2>We Are Digital Product Design Agency</h2>
+          <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+          <a href="">Get Started</a>
+        </div>
+      </div>
+      <div class="col-lg-5 offset-lg-1 col-md-5">
+        <div class="banner-right">
+          <img src="images/Banner.png" class="img-fluid w-100" alt="banner">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--=== Banner End===-->
+
+<!--=== Service Start===-->
+<section id="service">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 m-auto">
+            <div class="heading text-center">
+              <h2>Our Services</h2>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-sm-6">
+            <div class="service-item">
+              <div class="icon">
+                <svg width="38" height="37" viewBox="0 0 38 37" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.71097 14.9696C9.85436 15.1141 10.025 15.2288 10.2129 15.307C10.4009 15.3853 10.6025 15.4256 10.8061 15.4256C11.0097 15.4256 11.2114 15.3853 11.3993 15.307C11.5873 15.2288 11.7579 15.1141 11.9013 14.9696C12.0459 14.8263 12.1606 14.6558 12.2389 14.4679C12.3172 14.28 12.3575 14.0785 12.3575 13.875C12.3575 13.6715 12.3172 13.47 12.2389 13.2821C12.1606 13.0942 12.0459 12.9237 11.9013 12.7804L8.81634 9.69708C8.66964 9.55673 8.49666 9.44671 8.30732 9.37333C7.93179 9.21914 7.51058 9.21914 7.13505 9.37333C6.94571 9.44671 6.77273 9.55673 6.62603 9.69708L3.54109 12.7804C3.25064 13.0707 3.08746 13.4645 3.08746 13.875C3.08746 14.2855 3.25064 14.6793 3.54109 14.9696C3.83154 15.2599 4.22548 15.423 4.63624 15.423C5.04701 15.423 5.44095 15.2599 5.7314 14.9696L6.17871 14.5071V22.4929L5.7314 22.0304C5.44095 21.7401 5.04701 21.577 4.63624 21.577C4.22548 21.577 3.83154 21.7401 3.54109 22.0304C3.25064 22.3207 3.08746 22.7145 3.08746 23.125C3.08746 23.5355 3.25064 23.9293 3.54109 24.2196L6.62603 27.3029C6.77273 27.4433 6.94571 27.5533 7.13505 27.6267C7.31968 27.7082 7.51932 27.7504 7.72118 27.7504C7.92305 27.7504 8.12269 27.7082 8.30732 27.6267C8.49666 27.5533 8.66964 27.4433 8.81634 27.3029L11.9013 24.2196C12.0451 24.0758 12.1592 23.9052 12.237 23.7174C12.3148 23.5296 12.3549 23.3283 12.3549 23.125C12.3549 22.9217 12.3148 22.7204 12.237 22.5326C12.1592 22.3448 12.0451 22.1742 11.9013 22.0304C11.7575 21.8867 11.5867 21.7726 11.3988 21.6949C11.2109 21.6171 11.0095 21.577 10.8061 21.577C10.6027 21.577 10.4013 21.6171 10.2134 21.6949C10.0255 21.7726 9.85479 21.8867 9.71097 22.0304L9.26365 22.4929V14.5071L9.71097 14.9696ZM16.976 12.3333H32.4007C32.8098 12.3333 33.2021 12.1709 33.4914 11.8818C33.7807 11.5927 33.9432 11.2005 33.9432 10.7917C33.9432 10.3828 33.7807 9.99066 33.4914 9.70154C33.2021 9.41243 32.8098 9.25 32.4007 9.25H16.976C16.5669 9.25 16.1746 9.41243 15.8853 9.70154C15.596 9.99066 15.4335 10.3828 15.4335 10.7917C15.4335 11.2005 15.596 11.5927 15.8853 11.8818C16.1746 12.1709 16.5669 12.3333 16.976 12.3333ZM32.4007 16.9583H16.976C16.5669 16.9583 16.1746 17.1208 15.8853 17.4099C15.596 17.699 15.4335 18.0911 15.4335 18.5C15.4335 18.9089 15.596 19.301 15.8853 19.5901C16.1746 19.8792 16.5669 20.0417 16.976 20.0417H32.4007C32.8098 20.0417 33.2021 19.8792 33.4914 19.5901C33.7807 19.301 33.9432 18.9089 33.9432 18.5C33.9432 18.0911 33.7807 17.699 33.4914 17.4099C33.2021 17.1208 32.8098 16.9583 32.4007 16.9583ZM32.4007 24.6667H16.976C16.5669 24.6667 16.1746 24.8291 15.8853 25.1182C15.596 25.4073 15.4335 25.7995 15.4335 26.2083C15.4335 26.6172 15.596 27.0093 15.8853 27.2985C16.1746 27.5876 16.5669 27.75 16.976 27.75H32.4007C32.8098 27.75 33.2021 27.5876 33.4914 27.2985C33.7807 27.0093 33.9432 26.6172 33.9432 26.2083C33.9432 25.7995 33.7807 25.4073 33.4914 25.1182C33.2021 24.8291 32.8098 24.6667 32.4007 24.6667Z" fill="#5956E8"/></svg>
+              </div>
+              <h3>UI/UX Design</h3>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <div class="service-item">
+              <div class="icon">
+                <svg width="38" height="37" viewBox="0 0 38 37" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M29.7444 3.08337C29.3353 3.08337 28.943 3.2458 28.6537 3.53492C28.3645 3.82404 28.202 4.21617 28.202 4.62504V6.16671H20.4896C20.0805 6.16671 19.6882 6.32913 19.3989 6.61825C19.1096 6.90737 18.9471 7.2995 18.9471 7.70837V29.2917C18.9471 29.7006 19.1096 30.0927 19.3989 30.3818C19.6882 30.671 20.0805 30.8334 20.4896 30.8334H28.202V32.375C28.202 32.7839 28.3645 33.176 28.6537 33.4652C28.943 33.7543 29.3353 33.9167 29.7444 33.9167C30.1535 33.9167 30.5458 33.7543 30.8351 33.4652C31.1244 33.176 31.2869 32.7839 31.2869 32.375V4.62504C31.2869 4.21617 31.1244 3.82404 30.8351 3.53492C30.5458 3.2458 30.1535 3.08337 29.7444 3.08337ZM28.202 27.75H22.0321V9.25004H28.202V27.75ZM14.3197 3.08337C13.9106 3.08337 13.5183 3.2458 13.229 3.53492C12.9398 3.82404 12.7773 4.21617 12.7773 4.62504V7.70837H8.14985C7.74076 7.70837 7.34842 7.8708 7.05916 8.15992C6.76989 8.44904 6.60738 8.84117 6.60738 9.25004V27.75C6.60738 28.1589 6.76989 28.551 7.05916 28.8402C7.34842 29.1293 7.74076 29.2917 8.14985 29.2917H12.7773V32.375C12.7773 32.7839 12.9398 33.176 13.229 33.4652C13.5183 33.7543 13.9106 33.9167 14.3197 33.9167C14.7288 33.9167 15.1211 33.7543 15.4104 33.4652C15.6997 33.176 15.8622 32.7839 15.8622 32.375V4.62504C15.8622 4.21617 15.6997 3.82404 15.4104 3.53492C15.1211 3.2458 14.7288 3.08337 14.3197 3.08337ZM12.7773 26.2084H9.69232V10.7917H12.7773V26.2084Z" fill="#5956E8"/></svg>
+              </div>
+              <h3>Web Development</h3>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <div class="service-item">
+              <div class="icon">
+                <svg width="38" height="37" viewBox="0 0 38 37" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.2632 6.16671H16.5024C16.9115 6.16671 17.3038 6.00428 17.5931 5.71516C17.8824 5.42605 18.0449 5.03392 18.0449 4.62504C18.0449 4.21617 17.8824 3.82404 17.5931 3.53492C17.3038 3.2458 16.9115 3.08337 16.5024 3.08337H13.2632C12.8541 3.08337 12.4618 3.2458 12.1725 3.53492C11.8833 3.82404 11.7208 4.21617 11.7208 4.62504C11.7208 5.03392 11.8833 5.42605 12.1725 5.71516C12.4618 6.00428 12.8541 6.16671 13.2632 6.16671ZM5.27324 17.39C5.68233 17.39 6.07467 17.2276 6.36393 16.9385C6.6532 16.6494 6.81571 16.2572 6.81571 15.8484V12.6109C6.81571 12.202 6.6532 11.8099 6.36393 11.5208C6.07467 11.2316 5.68233 11.0692 5.27324 11.0692C4.86416 11.0692 4.47182 11.2316 4.18255 11.5208C3.89328 11.8099 3.73077 12.202 3.73077 12.6109V15.8484C3.73077 16.2572 3.89328 16.6494 4.18255 16.9385C4.47182 17.2276 4.86416 17.39 5.27324 17.39ZM22.9499 6.16671C22.9499 6.57558 23.1125 6.96771 23.4017 7.25683C23.691 7.54595 24.0833 7.70837 24.4924 7.70837C24.9015 7.70837 25.2938 7.54595 25.5831 7.25683C25.8724 6.96771 26.0349 6.57558 26.0349 6.16671V4.62504C26.0349 4.21617 25.8724 3.82404 25.5831 3.53492C25.2938 3.2458 24.9015 3.08337 24.4924 3.08337H22.9499C22.5409 3.08337 22.1485 3.2458 21.8593 3.53492C21.57 3.82404 21.4075 4.21617 21.4075 4.62504C21.4075 5.03392 21.57 5.42605 21.8593 5.71516C22.1485 6.00428 22.5409 6.16671 22.9499 6.16671ZM33.0377 11.6242H26.0349C26.0349 11.2153 25.8724 10.8232 25.5831 10.5341C25.2938 10.245 24.9015 10.0825 24.4924 10.0825C24.0833 10.0825 23.691 10.245 23.4017 10.5341C23.1125 10.8232 22.9499 11.2153 22.9499 11.6242H13.8185C13.4094 11.6242 13.0171 11.7866 12.7278 12.0758C12.4386 12.3649 12.2761 12.757 12.2761 13.1659V22.2925C11.867 22.2925 11.4746 22.455 11.1854 22.7441C10.8961 23.0332 10.7336 23.4253 10.7336 23.8342C10.7336 24.2431 10.8961 24.6352 11.1854 24.9243C11.4746 25.2134 11.867 25.3759 12.2761 25.3759V32.375C12.2761 32.7839 12.4386 33.176 12.7278 33.4652C13.0171 33.7543 13.4094 33.9167 13.8185 33.9167H33.0377C33.4468 33.9167 33.8391 33.7543 34.1284 33.4652C34.4177 33.176 34.5802 32.7839 34.5802 32.375V13.1659C34.5802 12.757 34.4177 12.3649 34.1284 12.0758C33.8391 11.7866 33.4468 11.6242 33.0377 11.6242ZM31.4952 30.8334H15.361V23.8496V14.7075H31.4952V30.8334ZM6.81571 3.08337H5.27324C4.86416 3.08337 4.47182 3.2458 4.18255 3.53492C3.89328 3.82404 3.73077 4.21617 3.73077 4.62504V6.16671C3.73077 6.57558 3.89328 6.96771 4.18255 7.25683C4.47182 7.54595 4.86416 7.70837 5.27324 7.70837C5.68233 7.70837 6.07467 7.54595 6.36393 7.25683C6.6532 6.96771 6.81571 6.57558 6.81571 6.16671C7.2248 6.16671 7.61713 6.00428 7.9064 5.71516C8.19567 5.42605 8.35818 5.03392 8.35818 4.62504C8.35818 4.21617 8.19567 3.82404 7.9064 3.53492C7.61713 3.2458 7.2248 3.08337 6.81571 3.08337ZM6.81571 22.2925C6.81571 21.8837 6.6532 21.4915 6.36393 21.2024C6.07467 20.9133 5.68233 20.7509 5.27324 20.7509C4.86416 20.7509 4.47182 20.9133 4.18255 21.2024C3.89328 21.4915 3.73077 21.8837 3.73077 22.2925V23.8342C3.73077 24.2431 3.89328 24.6352 4.18255 24.9243C4.47182 25.2134 4.86416 25.3759 5.27324 25.3759H6.81571C7.2248 25.3759 7.61713 25.2134 7.9064 24.9243C8.19567 24.6352 8.35818 24.2431 8.35818 23.8342C8.35818 23.4253 8.19567 23.0332 7.9064 22.7441C7.61713 22.455 7.2248 22.2925 6.81571 22.2925Z" fill="#5956E8"/></svg>
+              </div>
+              <h3>Digital Marketing</h3>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <div class="service-item">
+              <div class="icon">
+                <svg width="38" height="37" viewBox="0 0 38 37" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32.6211 28.1816V18.0683C33.0382 17.8364 33.3959 17.5109 33.6658 17.1174C33.9357 16.7239 34.1106 16.2731 34.1767 15.8006C34.2428 15.3281 34.1983 14.8467 34.0467 14.3943C33.895 13.9419 33.6404 13.5309 33.3029 13.1935C32.9653 12.8561 32.5541 12.6017 32.1014 12.4501C31.6488 12.2985 31.1672 12.254 30.6944 12.3201C30.2216 12.3862 29.7707 12.561 29.377 12.8308C28.9833 13.1006 28.6576 13.458 28.4256 13.875H23.3663V8.81829C23.7834 8.58637 24.141 8.26085 24.411 7.86736C24.6809 7.47387 24.8558 7.02313 24.9219 6.55062C24.988 6.0781 24.9435 5.59671 24.7918 5.14431C24.6402 4.69191 24.3856 4.28086 24.0481 3.94349C23.7105 3.60613 23.2993 3.35165 22.8466 3.2001C22.394 3.04855 21.9123 3.00404 21.4396 3.0701C20.9668 3.13615 20.5159 3.31096 20.1222 3.58076C19.7285 3.85057 19.4028 4.20801 19.1707 4.62495H9.05213C8.82009 4.20801 8.49441 3.85057 8.10071 3.58076C7.70701 3.31096 7.25604 3.13615 6.78328 3.0701C6.31052 3.00404 5.82887 3.04855 5.37624 3.2001C4.92361 3.35165 4.51234 3.60613 4.1748 3.94349C3.83726 4.28086 3.58265 4.69191 3.43102 5.14431C3.27939 5.59671 3.23486 6.0781 3.30095 6.55062C3.36704 7.02313 3.54193 7.47387 3.81188 7.86736C4.08182 8.26085 4.43945 8.58637 4.85661 8.81829V18.9316C4.43945 19.1635 4.08182 19.4891 3.81188 19.8825C3.54193 20.276 3.36704 20.7268 3.30095 21.1993C3.23486 21.6718 3.27939 22.1532 3.43102 22.6056C3.58265 23.058 3.83726 23.469 4.1748 23.8064C4.51234 24.1438 4.92361 24.3983 5.37624 24.5498C5.82887 24.7014 6.31052 24.7459 6.78328 24.6798C7.25604 24.6138 7.70701 24.4389 8.10071 24.1691C8.49441 23.8993 8.82009 23.5419 9.05213 23.125H14.1114V28.1816C13.6943 28.4135 13.3366 28.7391 13.0667 29.1325C12.7968 29.526 12.6219 29.9768 12.5558 30.4493C12.4897 30.9218 12.5342 31.4032 12.6858 31.8556C12.8375 32.308 13.0921 32.719 13.4296 33.0564C13.7672 33.3938 14.1784 33.6483 14.6311 33.7998C15.0837 33.9514 15.5653 33.9959 16.0381 33.9298C16.5109 33.8638 16.9618 33.6889 17.3555 33.4191C17.7492 33.1493 18.0749 32.7919 18.307 32.375H28.4256C28.6576 32.7919 28.9833 33.1493 29.377 33.4191C29.7707 33.6889 30.2216 33.8638 30.6944 33.9298C31.1672 33.9959 31.6488 33.9514 32.1014 33.7998C32.5541 33.6483 32.9653 33.3938 33.3029 33.0564C33.6404 32.719 33.895 32.308 34.0467 31.8556C34.1983 31.4032 34.2428 30.9218 34.1767 30.4493C34.1106 29.9768 33.9357 29.526 33.6658 29.1325C33.3959 28.7391 33.0382 28.4135 32.6211 28.1816ZM12.569 15.4166C12.5722 15.9547 12.7163 16.4826 12.9869 16.9478C13.2575 17.4129 13.6452 17.7993 14.1114 18.0683V20.0416H9.05213C8.78925 19.578 8.40542 19.1944 7.94155 18.9316V8.81829C8.40542 8.55554 8.78925 8.17191 9.05213 7.70829H19.1707C19.4336 8.17191 19.8174 8.55554 20.2813 8.81829V13.875H18.307C17.9634 13.2962 17.4399 12.8457 16.8163 12.5921C16.1926 12.3385 15.5031 12.2958 14.8529 12.4705C14.2027 12.6452 13.6275 13.0277 13.2151 13.5596C12.8028 14.0915 12.5758 14.7437 12.569 15.4166ZM20.2813 16.9583V18.9316C19.8174 19.1944 19.4336 19.578 19.1707 20.0416H17.1964V18.0683C17.6602 17.8055 18.0441 17.4219 18.307 16.9583H20.2813ZM29.5361 28.1816C29.0723 28.4444 28.6884 28.828 28.4256 29.2916H18.307C18.0441 28.828 17.6602 28.4444 17.1964 28.1816V23.125H19.1707C19.4028 23.5419 19.7285 23.8993 20.1222 24.1691C20.5159 24.4389 20.9668 24.6138 21.4396 24.6798C21.9123 24.7459 22.394 24.7014 22.8466 24.5498C23.2993 24.3983 23.7105 24.1438 24.0481 23.8064C24.3856 23.469 24.6402 23.058 24.7918 22.6056C24.9435 22.1532 24.988 21.6718 24.9219 21.1993C24.8558 20.7268 24.6809 20.276 24.411 19.8825C24.141 19.4891 23.7834 19.1635 23.3663 18.9316V16.9583H28.4256C28.6884 17.4219 29.0723 17.8055 29.5361 18.0683V28.1816Z" fill="#5956E8"/></svg>
+              </div>
+              <h3>Graphic Design</h3>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <div class="service-item">
+              <div class="icon">
+                <svg width="39" height="37" viewBox="0 0 39 37" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M25.7835 15.4166H22.6152V12.3333C22.6152 11.9244 22.4483 11.5323 22.1512 11.2432C21.8541 10.954 21.4512 10.7916 21.031 10.7916H13.1102C12.6901 10.7916 12.2872 10.954 11.9901 11.2432C11.693 11.5323 11.5261 11.9244 11.5261 12.3333V20.0416C11.5261 20.4505 11.693 20.8426 11.9901 21.1317C12.2872 21.4209 12.6901 21.5833 13.1102 21.5833H16.2786V24.6666C16.2786 25.0755 16.4455 25.4676 16.7425 25.7567C17.0396 26.0459 17.4426 26.2083 17.8627 26.2083H25.7835C26.2037 26.2083 26.6066 26.0459 26.9037 25.7567C27.2008 25.4676 27.3677 25.0755 27.3677 24.6666V16.9583C27.3677 16.5494 27.2008 16.1573 26.9037 15.8682C26.6066 15.579 26.2037 15.4166 25.7835 15.4166ZM16.2786 16.9583V18.5H14.6944V13.875H19.4469V15.4166H17.8627C17.4426 15.4166 17.0396 15.579 16.7425 15.8682C16.4455 16.1573 16.2786 16.5494 16.2786 16.9583ZM24.1994 23.125H19.4469V18.5H24.1994V23.125ZM33.7043 28.1816V8.81829C34.1327 8.58637 34.5 8.26085 34.7773 7.86736C35.0545 7.47387 35.2341 7.02313 35.302 6.55062C35.3699 6.0781 35.3242 5.59671 35.1684 5.14431C35.0127 4.69191 34.7512 4.28086 34.4045 3.94349C34.0579 3.60613 33.6355 3.35165 33.1706 3.2001C32.7058 3.04855 32.2111 3.00404 31.7256 3.0701C31.24 3.13615 30.7769 3.31096 30.3725 3.58076C29.9682 3.85057 29.6337 4.20801 29.3954 4.62495H9.49836C9.26005 4.20801 8.92557 3.85057 8.52123 3.58076C8.11689 3.31096 7.65373 3.13615 7.16819 3.0701C6.68266 3.00404 6.18799 3.04855 5.72313 3.2001C5.25826 3.35165 4.83588 3.60613 4.48921 3.94349C4.14255 4.28086 3.88106 4.69191 3.72533 5.14431C3.5696 5.59671 3.52387 6.0781 3.59175 6.55062C3.65962 7.02313 3.83924 7.47387 4.11648 7.86736C4.39372 8.26085 4.76101 8.58637 5.18945 8.81829V28.1816C4.76101 28.4135 4.39372 28.7391 4.11648 29.1325C3.83924 29.526 3.65962 29.9768 3.59175 30.4493C3.52387 30.9218 3.5696 31.4032 3.72533 31.8556C3.88106 32.308 4.14255 32.719 4.48921 33.0564C4.83588 33.3938 5.25826 33.6483 5.72313 33.7998C6.18799 33.9514 6.68266 33.9959 7.16819 33.9298C7.65373 33.8638 8.11689 33.6889 8.52123 33.4191C8.92557 33.1493 9.26005 32.7919 9.49836 32.375H29.3954C29.6337 32.7919 29.9682 33.1493 30.3725 33.4191C30.7769 33.6889 31.24 33.8638 31.7256 33.9298C32.2111 33.9959 32.7058 33.9514 33.1706 33.7998C33.6355 33.6483 34.0579 33.3938 34.4045 33.0564C34.7512 32.719 35.0127 32.308 35.1684 31.8556C35.3242 31.4032 35.3699 30.9218 35.302 30.4493C35.2341 29.9768 35.0545 29.526 34.7773 29.1325C34.5 28.7391 34.1327 28.4135 33.7043 28.1816ZM30.536 28.1816C30.0596 28.4444 29.6654 28.828 29.3954 29.2916H9.49836C9.22838 28.828 8.83417 28.4444 8.35777 28.1816V8.81829C8.83417 8.55554 9.22838 8.17191 9.49836 7.70829H29.3954C29.6654 8.17191 30.0596 8.55554 30.536 8.81829V28.1816Z" fill="#5956E8"/></svg>
+              </div>
+              <h3>Web Design</h3>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <div class="service-item">
+              <div class="icon">
+                <svg width="38" height="37" viewBox="0 0 38 37" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M31.4952 24.9442V12.0559C32.2351 11.7982 32.8974 11.3571 33.4201 10.7737C33.9427 10.1903 34.3086 9.48388 34.4835 8.72056C34.6583 7.95723 34.6364 7.16203 34.4198 6.40949C34.2031 5.65695 33.7989 4.9717 33.2449 4.41799C32.6909 3.86427 32.0053 3.46021 31.2523 3.24368C30.4994 3.02715 29.7038 3.00524 28.9401 3.18001C28.1763 3.35477 27.4695 3.72049 26.8858 4.24288C26.3022 4.76527 25.8608 5.42723 25.603 6.16671H12.708C12.4502 5.42723 12.0088 4.76527 11.4251 4.24288C10.8414 3.72049 10.1346 3.35477 9.3709 3.18001C8.60718 3.00524 7.81157 3.02715 7.05863 3.24368C6.3057 3.46021 5.6201 3.86427 5.06609 4.41799C4.51209 4.9717 4.10782 5.65695 3.89117 6.40949C3.67453 7.16203 3.65261 7.95723 3.82747 8.72056C4.00233 9.48388 4.36823 10.1903 4.89089 10.7737C5.41356 11.3571 6.07586 11.7982 6.81572 12.0559V24.9442C6.07586 25.2018 5.41356 25.643 4.89089 26.2264C4.36823 26.8097 4.00233 27.5162 3.82747 28.2795C3.65261 29.0428 3.67453 29.838 3.89117 30.5906C4.10782 31.3431 4.51209 32.0284 5.06609 32.5821C5.6201 33.1358 6.3057 33.5399 7.05863 33.7564C7.81157 33.9729 8.60718 33.9948 9.3709 33.8201C10.1346 33.6453 10.8414 33.2796 11.4251 32.7572C12.0088 32.2348 12.4502 31.5728 12.708 30.8334H25.603C25.8608 31.5728 26.3022 32.2348 26.8858 32.7572C27.4695 33.2796 28.1763 33.6453 28.9401 33.8201C29.7038 33.9948 30.4994 33.9729 31.2523 33.7564C32.0053 33.5399 32.6909 33.1358 33.2449 32.5821C33.7989 32.0284 34.2031 31.3431 34.4198 30.5906C34.6364 29.838 34.6583 29.0428 34.4835 28.2795C34.3086 27.5162 33.9427 26.8097 33.4201 26.2264C32.8974 25.643 32.2351 25.2018 31.4952 24.9442ZM29.9528 6.16671C30.2578 6.16671 30.5561 6.25712 30.8097 6.42652C31.0634 6.59592 31.2611 6.8367 31.3778 7.1184C31.4946 7.4001 31.5251 7.71008 31.4656 8.00914C31.4061 8.30819 31.2592 8.58289 31.0435 8.79849C30.8277 9.0141 30.5529 9.16093 30.2537 9.22042C29.9545 9.2799 29.6443 9.24937 29.3625 9.13269C29.0806 9.016 28.8397 8.8184 28.6702 8.56488C28.5008 8.31135 28.4103 8.01328 28.4103 7.70837C28.4103 7.2995 28.5728 6.90737 28.8621 6.61825C29.1513 6.32913 29.5437 6.16671 29.9528 6.16671ZM8.35819 6.16671C8.66326 6.16671 8.96148 6.25712 9.21514 6.42652C9.4688 6.59592 9.6665 6.8367 9.78325 7.1184C9.89999 7.4001 9.93054 7.71008 9.87102 8.00914C9.81151 8.30819 9.6646 8.58289 9.44888 8.79849C9.23316 9.0141 8.95832 9.16093 8.65911 9.22042C8.3599 9.2799 8.04976 9.24937 7.76791 9.13269C7.48606 9.016 7.24516 8.8184 7.07567 8.56488C6.90619 8.31135 6.81572 8.01328 6.81572 7.70837C6.81572 7.2995 6.97823 6.90737 7.2675 6.61825C7.55677 6.32913 7.9491 6.16671 8.35819 6.16671ZM8.35819 30.8334C8.05312 30.8334 7.7549 30.743 7.50124 30.5736C7.24758 30.4042 7.04988 30.1634 6.93313 29.8817C6.81639 29.6 6.78584 29.29 6.84536 28.9909C6.90488 28.6919 7.05178 28.4172 7.2675 28.2016C7.48322 27.986 7.75806 27.8391 8.05727 27.7797C8.35648 27.7202 8.66662 27.7507 8.94847 27.8674C9.23032 27.9841 9.47122 28.1817 9.64071 28.4352C9.8102 28.6887 9.90066 28.9868 9.90066 29.2917C9.90066 29.7006 9.73815 30.0927 9.44888 30.3818C9.15961 30.6709 8.76728 30.8334 8.35819 30.8334ZM25.603 27.75H12.708C12.4776 27.1035 12.1062 26.5162 11.6207 26.0309C11.1351 25.5456 10.5476 25.1744 9.90066 24.9442V12.0559C10.5476 11.8257 11.1351 11.4545 11.6207 10.9692C12.1062 10.4838 12.4776 9.89661 12.708 9.25004H25.603C25.8333 9.89661 26.2047 10.4838 26.6903 10.9692C27.1758 11.4545 27.7634 11.8257 28.4103 12.0559V24.9442C27.7634 25.1744 27.1758 25.5456 26.6903 26.0309C26.2047 26.5162 25.8333 27.1035 25.603 27.75ZM29.9528 30.8334C29.6477 30.8334 29.3495 30.743 29.0958 30.5736C28.8422 30.4042 28.6445 30.1634 28.5277 29.8817C28.411 29.6 28.3804 29.29 28.4399 28.9909C28.4994 28.6919 28.6464 28.4172 28.8621 28.2016C29.0778 27.986 29.3526 27.8391 29.6518 27.7797C29.9511 27.7202 30.2612 27.7507 30.543 27.8674C30.8249 27.9841 31.0658 28.1817 31.2353 28.4352C31.4048 28.6887 31.4952 28.9868 31.4952 29.2917C31.4952 29.7006 31.3327 30.0927 31.0435 30.3818C30.7542 30.6709 30.3619 30.8334 29.9528 30.8334Z" fill="#5956E8"/></svg>
+              </div>
+              <h3>Motion Design</h3>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+</section>
+<!--=== Service End===-->
+
+<!--=== Portfolio Start===-->
+<section id="Portfolio">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 m-auto">
+            <div class="heading text-center">
+              <h2>Our Work Portfolio</h2>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-3 col-sm-6">
+            <div class="port-item position-relative">
+              <img src="images/p1.png" class="img-fluid w-100" alt="">
+              <div class="port-overlay position-absolute text-center">
+                <h3>Graphic Design</h3>
+                <a href="">See Details<i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="port-item position-relative">
+              <img src="images/p2.png" class="img-fluid w-100" alt="">
+              <div class="port-overlay position-absolute text-center">
+                <h3>Graphic Design</h3>
+                <a href="">See Details<i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="port-item position-relative">
+              <img src="images/p3.png" class="img-fluid w-100" alt="">
+              <div class="port-overlay position-absolute text-center">
+                <h3>Graphic Design</h3>
+                <a href="">See Details<i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="port-item position-relative">
+              <img src="images/p4.png" class="img-fluid w-100" alt="">
+              <div class="port-overlay position-absolute text-center">
+                <h3>Graphic Design</h3>
+                <a href="">See Details<i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="port-item position-relative">
+              <img src="images/p5.png" class="img-fluid w-100" alt="">
+              <div class="port-overlay position-absolute text-center">
+                <h3>Graphic Design</h3>
+                <a href="">See Details<i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="port-item position-relative">
+              <img src="images/p6.png" class="img-fluid w-100" alt="">
+              <div class="port-overlay position-absolute text-center">
+                <h3>Graphic Design</h3>
+                <a href="">See Details<i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="port-item position-relative">
+              <img src="images/p7.png" class="img-fluid w-100" alt="">
+              <div class="port-overlay position-absolute text-center">
+                <h3>Graphic Design</h3>
+                <a href="">See Details<i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="port-item position-relative">
+              <img src="images/p8.png" class="img-fluid w-100" alt="">
+              <div class="port-overlay position-absolute text-center">
+                <h3>Graphic Design</h3>
+                <a href="">See Details<i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+</section>
+!--=== Portfolio End===-->
+
+!--=== Team Start===-->
+<section id="team">
+  <div class="container">
+    <div class="row">
+          <div class="col-lg-6 m-auto">
+            <div class="heading text-center">
+              <h2>Our Expert Team Member</h2>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-4">
+            <div class="team-item position-relative">
+              <img src="images/team1.png" class="img-fluid w-100" alt="">
+              <div class="team-overlay position-absolute"></div>
+              <div class="content position-absolute text-center">
+                <h3>Mahid Ahmed</h3>
+                <p>UX Designer</p>
+                </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <div class="team-item position-relative">
+              <img src="images/team2.png" class="img-fluid w-100" alt="">
+              <div class="team-overlay position-absolute"></div>
+              <div class="content position-absolute text-center">
+                <h3>Hasan Imam</h3>
+                <p>UX Designer</p>
+                </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <div class="team-item position-relative">
+              <img src="images/team3.png" class="img-fluid w-100" alt="">
+              <div class="team-overlay position-absolute"></div>
+              <div class="content position-absolute text-center">
+                <h3>Kazi Afia</h3>
+                <p>Digital Marketor</p>
+                </div>
+            </div>
+          </div>
+        </div>
+  </div>
+</section>
+!--=== Team End===-->
+
+!--=== Feedback Start===-->
+<section id="feedback">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="heading">
+              <h2>We Care About Our Customer Experience Too</h2>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-4">
+            <div class="feedback-item">
+              <div class="img">
+                <img src="images/feedback1.png" class="img-fluid" alt="">
+              </div>
+              <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+              <div class="d-flex justify-content-between">
+                <div class="info">
+                  <h4>Mahid Ahmed</h4>
+                  <p>UX Designer</p>
+                </div>
+                <div class="quotation align-self-end">
+                  <img src="images/q1.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <div class="feedback-item">
+              <div class="img">
+                <img src="images/feedback1.png" class="img-fluid" alt="">
+              </div>
+              <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+              <div class="d-flex justify-content-between">
+                <div class="info">
+                  <h4>Mahid Ahmed</h4>
+                  <p>UX Designer</p>
+                </div>
+                <div class="quotation align-self-end">
+                  <img src="images/q1.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <div class="feedback-item">
+              <div class="img">
+                <img src="images/feedback1.png" class="img-fluid" alt="">
+              </div>
+              <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+              <div class="d-flex justify-content-between">
+                <div class="info">
+                  <h4>Mahid Ahmed</h4>
+                  <p>UX Designer</p>
+                </div>
+                <div class="quotation align-self-end">
+                  <img src="images/q1.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+/section>
+!--=== Feedback End===-->
+
+<!--=== News Start===-->
+<section id="blog">
+      <div class="container">
+         <div class="row">
+          <div class="col-lg-6 m-auto">
+            <div class="heading text-center">
+              <h2>Our Letest News</h2>
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-4">
+            <div class="blog-item">
+              <img src="images/blog1.png" class="img-fluid w-100" alt="">
+              <div class="meta-data d-flex align-items-center">
+               <p><svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.2193 5C12.2193 6.06087 11.7976 7.07828 11.0471 7.82843C10.2966 8.57857 9.27863 9 8.21721 9C7.15579 9 6.13784 8.57857 5.38731 7.82843C4.63677 7.07828 4.21512 6.06087 4.21512 5C4.21512 3.93913 4.63677 2.92172 5.38731 2.17157C6.13784 1.42143 7.15579 1 8.21721 1C9.27863 1 10.2966 1.42143 11.0471 2.17157C11.7976 2.92172 12.2193 3.93913 12.2193 5V5ZM8.21721 12C6.35973 12 4.57832 12.7375 3.26488 14.0503C1.95144 15.363 1.21356 17.1435 1.21356 19H15.2209C15.2209 17.1435 14.483 15.363 13.1695 14.0503C11.8561 12.7375 10.0747 12 8.21721 12V12Z" stroke="#5D5D5D" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>Admin</p>
+                <p><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.26927 5V1M14.2734 5V1M5.26875 9H15.274M5.26875 13H15.274M3.2677 19H17.275C17.8057 19 18.3147 18.7893 18.6899 18.4142C19.0652 18.0391 19.276 17.5304 19.276 17V5C19.276 4.46957 19.0652 3.96086 18.6899 3.58579C18.3147 3.21071 17.8057 3 17.275 3H3.2677C2.73699 3 2.22802 3.21071 1.85275 3.58579C1.47749 3.96086 1.26666 4.46957 1.26666 5V17C1.26666 17.5304 1.47749 18.0391 1.85275 18.4142C2.22802 18.7893 2.73699 19 3.2677 19Z" stroke="#5D5D5D" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>07/11/2021</p>
+              </div>
+              <div class="blog-info">
+                <h3>Business Plans That Fit Your Best Blog</h3>
+              <p>There are many variations of passages of Lorem Ipsum , but the majority have suffered alteration in some form.</p>
+              <a href="">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <div class="blog-item">
+              <img src="images/blog2.png" class="img-fluid w-100" alt="">
+              <div class="meta-data d-flex align-items-center">
+               <p><svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.2193 5C12.2193 6.06087 11.7976 7.07828 11.0471 7.82843C10.2966 8.57857 9.27863 9 8.21721 9C7.15579 9 6.13784 8.57857 5.38731 7.82843C4.63677 7.07828 4.21512 6.06087 4.21512 5C4.21512 3.93913 4.63677 2.92172 5.38731 2.17157C6.13784 1.42143 7.15579 1 8.21721 1C9.27863 1 10.2966 1.42143 11.0471 2.17157C11.7976 2.92172 12.2193 3.93913 12.2193 5V5ZM8.21721 12C6.35973 12 4.57832 12.7375 3.26488 14.0503C1.95144 15.363 1.21356 17.1435 1.21356 19H15.2209C15.2209 17.1435 14.483 15.363 13.1695 14.0503C11.8561 12.7375 10.0747 12 8.21721 12V12Z" stroke="#5D5D5D" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>Admin</p>
+                <p><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.26927 5V1M14.2734 5V1M5.26875 9H15.274M5.26875 13H15.274M3.2677 19H17.275C17.8057 19 18.3147 18.7893 18.6899 18.4142C19.0652 18.0391 19.276 17.5304 19.276 17V5C19.276 4.46957 19.0652 3.96086 18.6899 3.58579C18.3147 3.21071 17.8057 3 17.275 3H3.2677C2.73699 3 2.22802 3.21071 1.85275 3.58579C1.47749 3.96086 1.26666 4.46957 1.26666 5V17C1.26666 17.5304 1.47749 18.0391 1.85275 18.4142C2.22802 18.7893 2.73699 19 3.2677 19Z" stroke="#5D5D5D" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>07/11/2021</p>
+              </div>
+              <div class="blog-info">
+                <h3>Business Plans That Fit Your Best Blog</h3>
+              <p>There are many variations of passages of Lorem Ipsum , but the majority have suffered alteration in some form.</p>
+              <a href="">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <div class="blog-item">
+              <img src="images/blog3.png" class="img-fluid w-100" alt="">
+              <div class="meta-data d-flex align-items-center">
+               <p><svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.2193 5C12.2193 6.06087 11.7976 7.07828 11.0471 7.82843C10.2966 8.57857 9.27863 9 8.21721 9C7.15579 9 6.13784 8.57857 5.38731 7.82843C4.63677 7.07828 4.21512 6.06087 4.21512 5C4.21512 3.93913 4.63677 2.92172 5.38731 2.17157C6.13784 1.42143 7.15579 1 8.21721 1C9.27863 1 10.2966 1.42143 11.0471 2.17157C11.7976 2.92172 12.2193 3.93913 12.2193 5V5ZM8.21721 12C6.35973 12 4.57832 12.7375 3.26488 14.0503C1.95144 15.363 1.21356 17.1435 1.21356 19H15.2209C15.2209 17.1435 14.483 15.363 13.1695 14.0503C11.8561 12.7375 10.0747 12 8.21721 12V12Z" stroke="#5D5D5D" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>Admin</p>
+                <p><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.26927 5V1M14.2734 5V1M5.26875 9H15.274M5.26875 13H15.274M3.2677 19H17.275C17.8057 19 18.3147 18.7893 18.6899 18.4142C19.0652 18.0391 19.276 17.5304 19.276 17V5C19.276 4.46957 19.0652 3.96086 18.6899 3.58579C18.3147 3.21071 17.8057 3 17.275 3H3.2677C2.73699 3 2.22802 3.21071 1.85275 3.58579C1.47749 3.96086 1.26666 4.46957 1.26666 5V17C1.26666 17.5304 1.47749 18.0391 1.85275 18.4142C2.22802 18.7893 2.73699 19 3.2677 19Z" stroke="#5D5D5D" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>07/11/2021</p>
+              </div>
+              <div class="blog-info">
+                <h3>Business Plans That Fit Your Best Blog</h3>
+              <p>There are many variations of passages of Lorem Ipsum , but the majority have suffered alteration in some form.</p>
+              <a href="">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+</section>
+<!--=== News End===-->
+
+<!--===Accordion Start===-->
+<section>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 m-auto">
+                <div class="heading text-center">
+                    <h2>FAQ - Frquently Asked Questions</h2>
+                    <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row py-5">
+            <div class="col-lg-12 m-auto">
+                <div class="accordion" id="accordionExample">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button d-flex justify-content-between" type="button" data-bs-toggle="collapse" data-bs-target="#one" aria-expanded="true" aria-controls="collapseOne">
+                                    <span>Will you make us earn?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="one" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    No. We Don't. We will not make you earn, but we can make you capable of earning. Earning will depend entirely on your subject-specific knowledge, skills, and qualifications. We will help you with training and proper guidance on specific courses, related marketplaces, and how to get jobs in the marketplace. You have to make your earning journey smooth by sharpening your skills through time, effort, and patience. And how much you earn will depend on how much effort and time you put into your job. And remember one thing; freelancing is not the only option for earning money. You can also earn by hunting local clients, doing remote jobs, or running your own business.
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#two" aria-expanded="false" aria-controls="collapseTwo">
+                                  <span>How do you conduct online classes? Do you only provide recorded classes?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="two" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                We conduct live classes in online courses via Zoom. We only provide important class records so that our students can watch the videos again and again until they understand the topic thoroughly. In addition, we also provide backup support in case any problem arises further.
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#three" aria-expanded="false" aria-controls="collapseThree">
+                                  <span>Can I work on online marketplaces only by taking courses at CIT?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="three" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    After completing a course you can work as a freelancer in the online market as well as get the opportunity in the local marketplace. At the end of the course we refer our students to various companies through our Career Placement Department. If you attend classes regularly, and complete the course by taking all the projects and exams, then you have a great chance of getting a well-paid job.
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#four" aria-expanded="false" aria-controls="collapseThree">
+                                  <span>Can I be successful doing online classes?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="four" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    The quality of our online and offline classes is the same. If you follow our guidelines properly and practice in the right way, you will definitely be successful.
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#five" aria-expanded="false" aria-controls="collapseThree">
+                                  <span>Will you provide a certificate?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="five" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Yes, you will receive a certificate if you successfully complete the course. You can also get a certification from the Govt Board of Technical Education by attending an assessment exam.
+                                </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seven" aria-expanded="false" aria-controls="collapseTwo">
+                                    <span>How do you conduct online classes? Do you only provide recorded classes?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="seven" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                We conduct live classes in online courses via Zoom. We only provide important class records so that our students can watch the videos again and again until they understand the topic thoroughly. In addition, we also provide backup support in case any problem arises further.
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#eight" aria-expanded="false" aria-controls="collapseThree">
+                                  <span>Can I work on online marketplaces only by taking courses at CIT?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="eight" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    After completing a course you can work as a freelancer in the online market as well as get the opportunity in the local marketplace. At the end of the course we refer our students to various companies through our Career Placement Department. If you attend classes regularly, and complete the course by taking all the projects and exams, then you have a great chance of getting a well-paid job.
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nine" aria-expanded="false" aria-controls="collapseThree">
+                                  <span>Can I be successful doing online classes?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="nine" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    The quality of our online and offline classes is the same. If you follow our guidelines properly and practice in the right way, you will definitely be successful.
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ten" aria-expanded="false" aria-controls="collapseThree">
+                                  <span>Will you provide a certificate?</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="ten" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Yes, you will receive a certificate if you successfully complete the course. You can also get a certification from the Govt Board of Technical Education by attending an assessment exam.
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#six" aria-expanded="false" aria-controls="collapseThree">
+                                  <span>Register Here</span>
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                </h2>
+                                <div id="six" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <form action="" method="POST">
+                                        <div class="row">
+                                            <div class="col-lg-6">
+                                                <div class="mb-3">
+                                                    <label class="form-label">Name</label>
+                                                    <input type="text" class="form-control">
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="mb-3">
+                                                    <label class="form-label">Email</label>
+                                                    <input type="text" class="form-control">
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="mb-3">
+                                                    <label class="form-label">Password</label>
+                                                    <input type="text" class="form-control">
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="mb-3">
+                                                    <label class="form-label">Confirm Password</label>
+                                                    <input type="text" class="form-control">
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6 m-auto">
+                                                <div class="mb-3 text-center">
+                                                    <button class="btn btn-primary">Register</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--===Accordion End===-->
+
+<!--===Tabs Start===-->
+<section class="pb-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#web" type="button" role="tab" aria-controls="pills-home" aria-selected="true">Web</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#graphic" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Graphic</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#digital" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Digital</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#annimation" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">3D Annimation</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#networking" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Networking</button>
+          </li>
+        </ul>
+        <div class="tab-content" id="pills-tabContent">
+          <div class="tab-pane fade show active" id="web" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+            <div class="row">
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="graphic" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="tab-text">
+                  <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit, impedit quos. Maiores, cum! Nostrum, officiis amet in consequatur, perspiciatis corrupti ad rerum sint reprehenderit debitis deserunt id, ut cupiditate. In molestiae voluptatibus iusto officiis, placeat blanditiis debitis sequi voluptas ex eum eligendi nulla id dicta tempora. Quisquam nam deleniti quam!</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="digital" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+            <div class="row">
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="annimation" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0"><div class="row">
+              <div class="col-lg-12">
+                <div class="tab-text">
+                  <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit, impedit quos. Maiores, cum! Nostrum, officiis amet in consequatur, perspiciatis corrupti ad rerum sint reprehenderit debitis deserunt id, ut cupiditate. In molestiae voluptatibus iusto officiis, placeat blanditiis debitis sequi voluptas ex eum eligendi nulla id dicta tempora. Quisquam nam deleniti quam!</p>
+                </div>
+              </div>
+            </div></div>
+          <div class="tab-pane fade" id="networking" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+            <div class="row">
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="gal-item">
+                  <img src="images/p1.png" class="img-fluid w-100" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--===Tabs End===-->
+
+<!--=== Footer Start===-->
+<footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-12 col-md-10 m-md-auto">
+         <div class="footer-item first-item">
+           <a href="">
+            <img src="images/footer logo.png" alt="">
+          </a>
+          <p>There are many variations of passages of Lorem Ipsum , but the majority have suffered alteration in some form.</p>
+          <div class="social">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""><i class="fa-brands fa-twitter"></i></a>
+          </div>
+         </div>
+        </div>
+        <div class="col-lg-2 col-6 col-md-3">
+          <div class="footer-item">
+            <h3>Company</h3>
+            <div class="footer-menu d-flex flex-column">
+              <a href="">About Us</a>
+              <a href="">Work</a>
+              <a href="">Latest News</a>
+              <a href="">Careers</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 col-6 col-md-3">
+          <div class="footer-item">
+            <h3>Product</h3>
+            <div class="footer-menu d-flex flex-column">
+              <a href="">Prototype</a>
+              <a href="">Plans & Pricing</a>
+              <a href="">Customers</a>
+              <a href="">Integrations</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 col-6 col-md-3">
+          <div class="footer-item">
+            <h3>Support</h3>
+            <div class="footer-menu d-flex flex-column">
+              <a href="">Help Desk</a>
+              <a href="">Sales</a>
+              <a href="">Become a Partner</a>
+              <a href="">Developers</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 col-6 col-md-3">
+          <div class="footer-item">
+            <h3>Contact</h3>
+            <p class="address">524 Broadway , NYC +1 777 - 978 - 5570</p>
+          </div>
+        </div>
+        </div>
+      </div>
+</footer>
+<!--=== Footer End===-->
+  </body>
+</html>
